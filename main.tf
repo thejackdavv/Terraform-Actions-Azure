@@ -18,9 +18,7 @@ terraform {
 }
 
 provider "azurerm" {
-  features {
-
-  }
+  features {}
 }
 
 resource "random_integer" "ri" {
